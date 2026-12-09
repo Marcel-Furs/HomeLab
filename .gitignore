@@ -1,0 +1,5 @@
+.env
+.pio/
+secrets.h
+.venv/
+__pycache__/
